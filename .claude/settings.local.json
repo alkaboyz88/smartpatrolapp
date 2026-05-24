@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Read(//opt/android/**)",
+      "Bash(find \"/c/Users/TIM SECURITY PIS/.gradle/wrapper\" -name \"gradle\" -o -name \"gradle.bat\" 2>/dev/null | head; echo \"---\"; ls \"/c/Users/TIM SECURITY PIS/.gradle/wrapper/dists\" 2>&1 | head; echo \"---\"; find \"/c/Users/TIM SECURITY PIS/.gradle/wrapper/dists\" -name \"gradle.bat\" 2>/dev/null | head -3)",
+      "Bash('/c/Users/TIM SECURITY PIS/.gradle/wrapper/dists/gradle-9.4.1-all/eckclv9s5vi9exbmnyvpg2a3h/gradle-9.4.1/bin/gradle' --version)",
+      "Bash('/c/Users/TIM SECURITY PIS/.gradle/wrapper/dists/gradle-9.4.1-all/eckclv9s5vi9exbmnyvpg2a3h/gradle-9.4.1/bin/gradle' :app:assembleDebug --no-daemon --console=plain)",
+      "Bash('/c/Users/TIM SECURITY PIS/.gradle/wrapper/dists/gradle-9.4.1-all/eckclv9s5vi9exbmnyvpg2a3h/gradle-9.4.1/bin/gradle' :app:assembleDebug --no-daemon --console=plain --offline)",
+      "PowerShell($gradle = \"$env:USERPROFILE\\\\.gradle\\\\wrapper\\\\dists\\\\gradle-9.4.1-all\\\\eckclv9s5vi9exbmnyvpg2a3h\\\\gradle-9.4.1\\\\bin\\\\gradle.bat\"; Set-Location \"C:\\\\dev\\\\Smartpatrolapp\"; & $gradle :app:assembleDebug --no-daemon --console=plain 2>&1 | Select-Object -Last 60)",
+      "Bash(Get-ChildItem -Path \"C:\\\\dev\\\\Smartpatrolapp\" -Recurse -Force)",
+      "Bash(Select-Object -First 30)",
+      "Bash(Format-Table FullName)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\dev\\\\Smartpatrolapp\\\\app\\\\src\" -Recurse | Where-Object {$_.Extension -eq \".kt\"} | Select-Object FullName | Head -30)",
+      "Bash(./gradlew.bat compileDebugKotlin --console=plain)",
+      "Bash(./gradlew.bat --no-daemon compileDebugKotlin --console=plain)",
+      "PowerShell(.\\\\gradlew.bat --no-daemon compileDebugKotlin --console=plain 2>&1)",
+      "Bash(git -C /c/dev/Smartpatrolapp log --all --oneline -- .env)",
+      "Bash(git -C /c/dev/Smartpatrolapp remote -v)",
+      "Bash(git -C /c/dev/Smartpatrolapp status --short)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" \"https://pyrmtowhdmfaxbhpktbv.supabase.co/rest/v1/vessels?select=name&limit=1\" -H \"apikey: sb_publishable_nIV7j4goAG4ubZYnET5PGw_XTdVxtNw\" -H \"Authorization: Bearer sb_publishable_nIV7j4goAG4ubZYnET5PGw_XTdVxtNw\")",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" \"https://pyrmtowhdmfaxbhpktbv.supabase.co/rest/v1/vessels?select=name&limit=1\" -H \"apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB5cm10b3doZG1mYXhiaHBrdGJ2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk0NjkzNTgsImV4cCI6MjA5NTA0NTM1OH0.g5u6zjW3lEbbfMHu5TgUApwlD4mzwyxdmXsCAFklY_8\" -H \"Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB5cm10b3doZG1mYXhiaHBrdGJ2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk0NjkzNTgsImV4cCI6MjA5NTA0NTM1OH0.g5u6zjW3lEbbfMHu5TgUApwlD4mzwyxdmXsCAFklY_8\")",
+      "Bash(curl -s \"https://pyrmtowhdmfaxbhpktbv.supabase.co/rest/v1/users?select=email&limit=1\" -H \"apikey: sb_publishable_nIV7j4goAG4ubZYnET5PGw_XTdVxtNw\" -H \"Authorization: Bearer sb_publishable_nIV7j4goAG4ubZYnET5PGw_XTdVxtNw\")",
+      "Bash(curl -s \"https://pyrmtowhdmfaxbhpktbv.supabase.co/rest/v1/users?select=*&limit=0\" -H \"apikey: sb_publishable_nIV7j4goAG4ubZYnET5PGw_XTdVxtNw\" -H \"Authorization: Bearer sb_publishable_nIV7j4goAG4ubZYnET5PGw_XTdVxtNw\")",
+      "Bash(curl -s -w \"\\\\nHTTP %{http_code}\\\\n\" \"https://pyrmtowhdmfaxbhpktbv.supabase.co/rest/v1/users?select=password&limit=1\" -H \"apikey: sb_publishable_nIV7j4goAG4ubZYnET5PGw_XTdVxtNw\" -H \"Authorization: Bearer sb_publishable_nIV7j4goAG4ubZYnET5PGw_XTdVxtNw\")",
+      "Bash(curl -s -w \"\\\\nHTTP %{http_code}\\\\n\" \"https://pyrmtowhdmfaxbhpktbv.supabase.co/rest/v1/users?select=fullName&limit=1\" -H \"apikey: sb_publishable_nIV7j4goAG4ubZYnET5PGw_XTdVxtNw\" -H \"Authorization: Bearer sb_publishable_nIV7j4goAG4ubZYnET5PGw_XTdVxtNw\")"
+    ]
+  }
+}

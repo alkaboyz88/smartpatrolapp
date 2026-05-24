@@ -1,0 +1,6 @@
+{
+  "name": "SmartPatrol",
+  "description": "Aplikasi patroli petugas jaga kapal non operasional dengan sinkronisasi real-time, lapor foto berbasis lokasi, anti manipulasi waktu NTP, dan SOS instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
